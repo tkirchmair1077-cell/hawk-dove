@@ -1,0 +1,219 @@
+{
+  "title": "FOMC · Hawk-Dove-Barometer (Variante B)",
+  "data_as_of": "27.11.2026 (Blackout seit 28.11.)",
+  "comment_as_of": "01.12.2026",
+  "delta": "Δ zum letzten Stand (20.11.): Stimmberechtigte +0.02, alle +0.02 (d)",
+  "value": 0.52,
+  "value_all": 0.6,
+  "value_label": "Stimmberechtigte · alle eingeordneten Mitglieder +0.60",
+  "scale": [
+    "−2 Senkung",
+    "−1",
+    "0 abwarten",
+    "+1 25-bp-Schritte",
+    "+2 50 bp oder schneller"
+  ],
+  "columns": [
+    "Mitglied",
+    "Score",
+    "Seite −100..+100",
+    "Quellentyp (90 Tage)",
+    "Datum"
+  ],
+  "col_widths": [
+    "26%",
+    "9%",
+    "13%",
+    "30%",
+    "22%"
+  ],
+  "show_latest": 5,
+  "rows": [
+    {
+      "name": "Williams",
+      "voter": true,
+      "score": 0.27,
+      "page_score": "+13.4",
+      "source_type": "Headline (U), Rede",
+      "date_display": "23.11.",
+      "sort_date": "2026-11-23"
+    },
+    {
+      "name": "Logan",
+      "voter": true,
+      "score": 0.89,
+      "page_score": "+44.4",
+      "source_type": "Rede",
+      "date_display": "13.11.",
+      "sort_date": "2026-11-13"
+    },
+    {
+      "name": "Musalem",
+      "voter": false,
+      "score": 1.31,
+      "page_score": "+65.3",
+      "source_type": "Rede",
+      "date_display": "17.11.",
+      "sort_date": "2026-11-17"
+    },
+    {
+      "name": "Jefferson",
+      "voter": true,
+      "score": 0.15,
+      "page_score": "+7.7",
+      "source_type": "Rede",
+      "date_display": "13.11.",
+      "sort_date": "2026-11-13"
+    },
+    {
+      "name": "Collins",
+      "voter": false,
+      "score": 0.8,
+      "page_score": "+40.0",
+      "source_type": "Rede",
+      "date_display": "13.10.",
+      "sort_date": "2026-10-13"
+    },
+    {
+      "name": "Bowman",
+      "voter": true,
+      "score": 0.3,
+      "page_score": "+15.0",
+      "source_type": "Rede",
+      "date_display": "10.11.",
+      "sort_date": "2026-11-10"
+    },
+    {
+      "name": "Waller",
+      "voter": true,
+      "score": 1.21,
+      "page_score": "+60.7",
+      "source_type": "Interview (Primärquelle), Rede",
+      "date_display": "18.11.",
+      "sort_date": "2026-11-18"
+    },
+    {
+      "name": "Barr",
+      "voter": true,
+      "score": 0.5,
+      "page_score": "+25.0",
+      "source_type": "Rede",
+      "date_display": "18.11.",
+      "sort_date": "2026-11-18"
+    },
+    {
+      "name": "Hammack",
+      "voter": true,
+      "score": 0.67,
+      "page_score": "+33.5",
+      "source_type": "Headline (U), Rede",
+      "date_display": "12.11.",
+      "sort_date": "2026-11-12"
+    },
+    {
+      "name": "Cook",
+      "voter": true,
+      "score": 0.5,
+      "page_score": "+25.0",
+      "source_type": "Rede",
+      "date_display": "20.11.",
+      "sort_date": "2026-11-20"
+    },
+    {
+      "name": "Paulson",
+      "voter": true,
+      "score": 0.38,
+      "page_score": "+18.9",
+      "source_type": "Headline (U), Rede",
+      "date_display": "20.11.",
+      "sort_date": "2026-11-20"
+    },
+    {
+      "name": "Daly",
+      "voter": false,
+      "score": 0.7,
+      "page_score": "+35.0",
+      "source_type": "Rede, Interview (Primärquelle)",
+      "date_display": "12.11.",
+      "sort_date": "2026-11-12"
+    },
+    {
+      "name": "Schmid",
+      "voter": false,
+      "score": 0.4,
+      "page_score": "+20.2",
+      "source_type": "Rede",
+      "date_display": "15.11.",
+      "sort_date": "2026-11-15"
+    },
+    {
+      "name": "Goolsbee",
+      "voter": false,
+      "score": 0.9,
+      "page_score": "+45.0",
+      "source_type": "Headline (U), Rede",
+      "date_display": "19.11.",
+      "sort_date": "2026-11-19"
+    },
+    {
+      "name": "Barkin",
+      "voter": false,
+      "score": 0.4,
+      "page_score": "+20.0",
+      "source_type": "Rede",
+      "date_display": "22.9.",
+      "sort_date": "2026-09-22"
+    },
+    {
+      "name": "Powell",
+      "voter": true,
+      "score": null,
+      "page_score": null,
+      "source_type": "–",
+      "date_display": "keine gewertete Aussage im 90-Tage-Fenster",
+      "sort_date": ""
+    },
+    {
+      "name": "Kashkari",
+      "voter": true,
+      "score": 0.5,
+      "page_score": "+24.8",
+      "source_type": "Headline (U), Rede",
+      "date_display": "18.11.",
+      "sort_date": "2026-11-18"
+    },
+    {
+      "name": "Venable",
+      "voter": false,
+      "score": null,
+      "page_score": null,
+      "source_type": "–",
+      "date_display": "keine gewertete Aussage im 90-Tage-Fenster",
+      "sort_date": ""
+    },
+    {
+      "name": "Warsh",
+      "voter": true,
+      "score": 0.36,
+      "page_score": "+18.2",
+      "source_type": "Pressekonferenz",
+      "date_display": "28.10.",
+      "sort_date": "2026-10-28"
+    },
+    {
+      "name": "Shukla",
+      "voter": false,
+      "score": null,
+      "page_score": null,
+      "source_type": "–",
+      "date_display": "keine gewertete Aussage im 90-Tage-Fenster",
+      "sort_date": ""
+    }
+  ],
+  "method": [
+    "Skala (d): Seiten-Score (−100..+100, Variante B: eigene Aussagen, 90-Tage-Fenster, 30 Tage Halbwertszeit, Lagerlinie ±20) ÷ 50 = −2..+2; der Seiten-Score bleibt als Zusatzspalte. Grosser Marker = 11 eingeordnete Stimmberechtigte, kleiner Marker = alle 17 eingeordneten Mitglieder; einfaches Mittel (d).",
+    "Gewichte je Aussage (d): Primärquelle (Rede, Blog, Testimony, Pressekonferenz, Interview beim interviewenden Medium) 2/3, Headline bzw. reine Pressemeldung 1/3; berichtet eine Headline nur über eine gewertete Rede, zählt nur die Rede. Unbestätigte Interviews zählen nicht. Datum = jüngste gewertete Aussage; Tabelle: neueste 5, ältere aufklappbar.",
+    "Lizenzierte Medien (Nachrichtenagenturen, Bezahlzeitungen, Wirtschafts-TV) werden höchstens verlinkt oder paraphrasiert; Headline-Wortlaut bleibt intern. Gewichte, Halbwertszeit und Schwellen nicht validiert.",
+    "Staff-Einschätzung, kein Produkt der Federal Reserve und keine Empfehlung. Anpassung nur bei neuer Evidenz; ruhige Tage still."
+  ]
+}

@@ -102,6 +102,28 @@ select,input[type=search]{background:var(--surface-2);color:var(--text);border:1
 footer{border-top:1px solid var(--border);padding:20px 0 40px;color:var(--text-3);font-size:12px}
 #err{display:none;background:var(--hawk-bg);border:1px solid var(--hawk);border-radius:10px;padding:12px 16px;margin:0 0 18px}
 @media (max-width:900px){.camps{grid-template-columns:1fr}.wrap,.top-inner{padding-left:16px;padding-right:16px}}
+
+.hdb{font-variant-numeric:tabular-nums}
+.hdb-h{margin:0 0 4px;font-size:15px;font-weight:650;display:flex;align-items:center;gap:8px}
+.hdb-q{font-size:10px;font-weight:700;border:1px solid var(--border-strong,#cfd7e2);border-radius:4px;padding:0 5px;color:var(--text-2,#56657c)}
+.hdb-meta{font-size:11.5px;color:var(--text-2,#56657c);margin-bottom:8px}
+.hdb-big{font-size:26px;font-weight:650;margin:2px 0 6px}
+.hdb-big span{font-size:12.5px;font-weight:500;color:var(--text-2,#56657c);margin-left:6px}
+.hdb-bar{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#2f5d9e 0%,#c9d3e0 50%,#c4514c 100%);margin:6px 0 4px}
+.hdb-dot{position:absolute;top:-3px;width:16px;height:16px;border-radius:8px;background:var(--accent);border:2px solid var(--surface);transform:translateX(-50%);box-shadow:0 0 0 1px var(--accent)}
+.hdb-dot2{position:absolute;top:-1px;width:12px;height:12px;border-radius:6px;background:var(--surface);border:2px solid var(--accent);transform:translateX(-50%)}
+.hdb-scale{display:flex;justify-content:space-between;font-size:10.5px;color:var(--text-3,#8391a6);margin-bottom:8px}
+.hdb-t{width:100%;border-collapse:collapse;font-size:12.5px;table-layout:fixed}
+.hdb-t th{text-align:left;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--text-3,#8391a6);font-weight:650;padding:5px 6px;border-bottom:1px solid var(--border,#e2e7ee)}
+.hdb-t td{padding:6px;border-bottom:1px solid var(--border,#e2e7ee);vertical-align:top}
+.hdb-sc{font-weight:650;white-space:nowrap}
+.hdb-sub,.hdb-dt{color:var(--text-2,#56657c)}
+.hdb-nv{color:var(--text-3,#8391a6);font-size:11.5px}
+.hdb-nonvoter td{color:var(--text-2,#56657c)}
+.hdb-na td{color:var(--text-3,#8391a6)}
+.hdb-older{margin-top:6px}
+.hdb-older>summary{cursor:pointer;font-size:12px;font-weight:650;color:var(--text-2,#56657c);padding:4px 0}
+.hdb-foot{margin-top:10px;font-size:11px;line-height:1.45;color:var(--text-3,#8391a6)}
 </style>
 </head>
 <body>
@@ -117,7 +139,7 @@ footer{border-top:1px solid var(--border);padding:20px 0 40px;color:var(--text-3
       <div class="blk"><span class="lbl">Stand</span><span class="val" id="m-asof">–</span><span class="subval" id="m-window"></span></div>
     </div>
     <nav class="jump" aria-label="Sprungmarken">
-      <a href="#vorbehalte">Vorbehalte</a><a href="#lager">Lager</a><a href="#mitglieder">Mitglieder</a><a href="#verlauf">Verlauf</a><a href="#ereignisse">Ereignisse</a><a href="#methode">Methode</a>
+      <a href="#vorbehalte">Vorbehalte</a><a href="#barometer">Barometer</a><a href="#lager">Lager</a><a href="#mitglieder">Mitglieder</a><a href="#verlauf">Verlauf</a><a href="#ereignisse">Ereignisse</a><a href="#methode">Methode</a>
     </nav>
   </div>
 </header>
@@ -127,10 +149,12 @@ footer{border-top:1px solid var(--border);padding:20px 0 40px;color:var(--text-3
 
 <section class="banner" id="vorbehalte" aria-labelledby="vb-h">
   <h2 id="vb-h">Vorbehalte – bitte zuerst lesen</h2>
-  <p><strong>Gewichte, Fenster und die ±20-Lagerlinie sind nicht validiert.</strong> Die Spalte «vs. Markt» zeigt nur eine Richtung und ist eine Diagnose, kein verlässlicher Marktvergleich. Interviews zählen mit reduziertem Gewicht und erscheinen nur als Paraphrase mit Link. Keine Anlageempfehlung.</p>
+  <p><strong>Gewichte, Fenster und die ±20-Lagerlinie sind nicht validiert.</strong> Die Spalte «vs. Markt» zeigt nur eine Richtung und ist eine Diagnose, kein verlässlicher Marktvergleich. Primärquellen (Reden, Blogs, Testimony und Interviews, in denen das Mitglied selbst spricht) zählen 2/3, Headlines und Pressemeldungen 1/3; eine Headline zu einer bereits gewerteten Rede entfällt, alte unbestätigte Einträge zählen 0. Keine Anlageempfehlung.</p>
   <p class="small" style="color:var(--text-2);margin:0">Vollständige Liste aus dem Datenpaket (vorbehalte.json, Originalsprache):</p>
   <ol id="vb-list"></ol>
 </section>
+
+<section class="panel" id="barometer" aria-label="Hawk-Dove-Barometer"><div id="hdb-card" hidden></div></section>
 
 <section class="panel" id="lager">
   <h2>Lager nach eigenen Aussagen</h2>
@@ -202,6 +226,37 @@ const VSM = {"less hawkish than priced":"weniger hawkish als eingepreist","more 
 const VSM_TIP = "Nur Diagnose: Die Zuordnung der Aussagen zum Marktpfad trägt nicht und ist nicht validiert. Es werden keine Marktzahlen veröffentlicht.";
 const isIv = e => String(e.source_type||"").toLowerCase().indexOf("interview") >= 0;
 
+function hdbRender(el, M){
+  if (!el || !M) { if (el) el.hidden = true; return; }
+  el.hidden = false;
+  var e = function(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); };
+  var sg = function(v){ if (v==null) return "n/a"; v = Number(v); return Math.abs(v)<0.005 ? "0" : (v>0?"+":"−")+Math.abs(v).toFixed(2); };
+  var pos = function(v){ return Math.max(0, Math.min(100, (Number(v)+2)/4*100)); };
+  var cols = M.columns || ["Mitglied","Score","Quellentyp","Datum"];
+  var row = function(r){
+    var c = '<td>'+e(r.name)+(r.voter?'':' <span class="hdb-nv">· nicht stimmberechtigt</span>')+'</td><td class="hdb-sc">'+sg(r.score)+'</td>';
+    if (r.page_score !== undefined) c += '<td class="hdb-sub">'+(r.page_score==null?"–":e(r.page_score))+'</td>';
+    c += '<td>'+e(r.source_type)+'</td><td class="hdb-dt">'+e(r.date_display)+'</td>';
+    return '<tr class="'+(r.voter?'':'hdb-nonvoter')+(r.score==null?' hdb-na':'')+'">'+c+'</tr>';
+  };
+  var rows = (M.rows||[]).slice().sort(function(a,b){ return (b.sort_date||"").localeCompare(a.sort_date||"") || ((b.score==null?-9:b.score)-(a.score==null?-9:a.score)) || a.name.localeCompare(b.name); });
+  var n = M.show_latest || 5, top = rows.slice(0,n), older = rows.slice(n);
+  var head = '<thead><tr>'+cols.map(function(c){return '<th>'+e(c)+'</th>';}).join("")+'</tr></thead>';
+  var cg = M.col_widths ? '<colgroup>'+M.col_widths.map(function(w){return '<col style="width:'+w+'">';}).join("")+'</colgroup>' : '';
+  var tbl = function(rs){ return '<table class="hdb-t">'+cg+head+'<tbody>'+rs.map(row).join("")+'</tbody></table>'; };
+  el.innerHTML =
+    '<div class="hdb">'+
+    '<h3 class="hdb-h">'+e(M.title)+' <span class="hdb-q">d</span></h3>'+
+    '<div class="hdb-meta">Daten per '+e(M.data_as_of)+' · Kommentar per '+e(M.comment_as_of)+' · '+e(M.delta)+'</div>'+
+    '<div class="hdb-big">'+sg(M.value)+' <span>'+e(M.value_label)+'</span></div>'+
+    '<div class="hdb-bar"><i class="hdb-dot" style="left:'+pos(M.value)+'%" title="'+sg(M.value)+'"></i>'+
+      (M.value_all!=null?'<i class="hdb-dot2" style="left:'+pos(M.value_all)+'%" title="'+sg(M.value_all)+'"></i>':'')+'</div>'+
+    '<div class="hdb-scale">'+(M.scale||[]).map(function(s){return '<span>'+e(s)+'</span>';}).join("")+'</div>'+
+    tbl(top)+
+    (older.length ? '<details class="hdb-older"><summary>Ältere Einträge ('+older.length+')</summary>'+tbl(older)+'</details>' : '')+
+    '<div class="hdb-foot">'+(M.method||[]).map(function(s){return e(s);}).join(" ")+'</div>'+
+    '</div>';
+}
 function render(B){
   const asOf = B.as_of || {}, persons = B.persons || [], events = B.events || [], vb = B.vorbehalte || {};
   const ver = (String(asOf.model_version||"").match(/v[\d.]+[a-z]?$/)||["v3.2f"])[0];
@@ -210,6 +265,7 @@ function render(B){
   document.getElementById("m-asof").textContent = fmtDate(asOf.as_of_date);
   document.getElementById("m-window").textContent = "Fenster " + fmtDate(asOf.window_start) + " – " + fmtDate(asOf.window_end);
   document.getElementById("foot-meta").textContent = "Version " + ver + " · Stand " + fmtDate(asOf.as_of_date) + " (" + (asOf.as_of_timezone||"Europe/Zurich") + ") · " + (asOf.ledger_version||"");
+  hdbRender(document.getElementById("hdb-card"), B.barometer);
   document.getElementById("vb-list").innerHTML = (vb.items||[]).map(t => "<li>"+esc(t)+"</li>").join("");
 
   const last = p => (p.lean_history && p.lean_history.length) ? p.lean_history[p.lean_history.length-1] : {};
