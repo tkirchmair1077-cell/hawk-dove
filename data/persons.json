@@ -8,11 +8,11 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "full",
-    "evidence_count": 5,
+    "evidence_count": 6,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Centrist",
-    "score": 5.0,
+    "score": 13.4,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "n/a",
     "trend_flag": "no material trend",
@@ -53,6 +53,13 @@
         "title": "Unwavering Dedication",
         "core_quote": "If the economy evolves in a manner broadly consistent with my forecast, one further upward adjustment of the federal funds target range may be appropriate late this year to support a timelier return of inflation to target. But that is just my forecast, and time—and the totality of the data—will tell.",
         "primary_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil260929",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-11-23",
+        "title": "The Economic Mixdown (University of Mount Saint Vincent)",
+        "core_quote": "We must take actions over time that will ensure that we get inflation back to our 2 percent goal in a timely manner and on a sustained basis. There is still work to do to get that done.",
+        "primary_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
         "quote_status": "verbatim official"
       }
     ],
@@ -184,10 +191,17 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 5.0,
+        "as_of": "2026-11-30",
+        "score": 13.4,
         "camp": "Centrist",
-        "n": 1,
+        "n": 3,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 13.4,
+        "camp": "Centrist",
+        "n": 3,
         "provisional": true
       }
     ]
@@ -412,7 +426,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 44.4,
+        "camp": "Hawk",
+        "n": 4,
+        "provisional": false
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 44.4,
         "camp": "Hawk",
         "n": 4,
@@ -626,7 +647,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 65.3,
+        "camp": "Hawk",
+        "n": 3,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 65.3,
         "camp": "Hawk",
         "n": 3,
@@ -840,7 +868,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 7.7,
+        "camp": "Centrist",
+        "n": 2,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 7.7,
         "camp": "Centrist",
         "n": 2,
@@ -861,7 +896,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 36.3,
+    "score": 40.0,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "becoming more hawkish",
@@ -1068,10 +1103,17 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 36.3,
+        "as_of": "2026-11-30",
+        "score": 40.0,
         "camp": "Hawk",
-        "n": 2,
+        "n": 1,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 40.0,
+        "camp": "Hawk",
+        "n": 1,
         "provisional": true
       }
     ]
@@ -1193,7 +1235,7 @@
       {
         "as_of": "2025-11-30",
         "score": -20.0,
-        "camp": "Dove",
+        "camp": "Centrist",
         "n": 1,
         "provisional": true
       },
@@ -1275,7 +1317,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 15.0,
+        "camp": "Centrist",
+        "n": 1,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 15.0,
         "camp": "Centrist",
         "n": 1,
@@ -1296,7 +1345,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 54.2,
+    "score": 60.7,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "becoming more hawkish",
@@ -1517,8 +1566,15 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 54.2,
+        "as_of": "2026-11-30",
+        "score": 60.7,
+        "camp": "Hawk",
+        "n": 4,
+        "provisional": false
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 60.7,
         "camp": "Hawk",
         "n": 4,
         "provisional": false
@@ -1538,7 +1594,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 23.5,
+    "score": 25.0,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -1738,11 +1794,18 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
         "score": 23.5,
         "camp": "Hawk",
         "n": 4,
         "provisional": false
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 25.0,
+        "camp": "Hawk",
+        "n": 3,
+        "provisional": true
       }
     ]
   },
@@ -1759,10 +1822,10 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 36.9,
+    "score": 33.5,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
-    "trend_flag": "becoming more hawkish",
+    "trend_flag": "no material trend",
     "current_stance_label": "90-day / 30-day half-life, own scores",
     "public_camp_note": "",
     "weights_and_thresholds": "nicht validiert / not validated",
@@ -1959,11 +2022,18 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 36.9,
+        "as_of": "2026-11-30",
+        "score": 33.5,
         "camp": "Hawk",
-        "n": 3,
-        "provisional": true
+        "n": 4,
+        "provisional": false
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 33.5,
+        "camp": "Hawk",
+        "n": 4,
+        "provisional": false
       }
     ]
   },
@@ -2187,7 +2257,14 @@
         "provisional": false
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 25.0,
+        "camp": "Hawk",
+        "n": 4,
+        "provisional": false
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 25.0,
         "camp": "Hawk",
         "n": 4,
@@ -2208,7 +2285,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Centrist",
-    "score": 18.7,
+    "score": 18.9,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -2408,11 +2485,18 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 18.7,
+        "as_of": "2026-11-30",
+        "score": 18.9,
         "camp": "Centrist",
-        "n": 3,
-        "provisional": true
+        "n": 4,
+        "provisional": false
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 18.9,
+        "camp": "Centrist",
+        "n": 4,
+        "provisional": false
       }
     ]
   },
@@ -2594,7 +2678,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 35.0,
+        "camp": "Hawk",
+        "n": 2,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 35.0,
         "camp": "Hawk",
         "n": 2,
@@ -2815,7 +2906,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 20.2,
+        "camp": "Hawk",
+        "n": 2,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 20.2,
         "camp": "Hawk",
         "n": 2,
@@ -2994,7 +3092,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 45.0,
+        "camp": "Hawk",
+        "n": 2,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 45.0,
         "camp": "Hawk",
         "n": 2,
@@ -3168,7 +3273,7 @@
       {
         "as_of": "2026-09-30",
         "score": 20.0,
-        "camp": "Hawk",
+        "camp": "Centrist",
         "n": 1,
         "provisional": true
       },
@@ -3180,7 +3285,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": 20.0,
+        "camp": "Centrist",
+        "n": 1,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": 20.0,
         "camp": "Centrist",
         "n": 1,
@@ -3548,7 +3660,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": null,
+        "camp": "nicht eingeordnet",
+        "n": 0,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
@@ -3569,7 +3688,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 29.1,
+    "score": 24.8,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -3734,8 +3853,15 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 29.1,
+        "as_of": "2026-11-30",
+        "score": 24.8,
+        "camp": "Hawk",
+        "n": 2,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 24.8,
         "camp": "Hawk",
         "n": 2,
         "provisional": true
@@ -3899,7 +4025,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": null,
+        "camp": "nicht eingeordnet",
+        "n": 0,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
@@ -3920,7 +4053,7 @@
     "fallback_method": "in-window span 133 days is under 365",
     "bar_note": "in-window span 133 days is under 365",
     "camp": "Centrist",
-    "score": 17.0,
+    "score": 18.2,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -4155,10 +4288,17 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
-        "score": 17.0,
+        "as_of": "2026-11-30",
+        "score": 18.2,
         "camp": "Centrist",
-        "n": 3,
+        "n": 2,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
+        "score": 18.2,
+        "camp": "Centrist",
+        "n": 2,
         "provisional": true
       }
     ]
@@ -4312,7 +4452,14 @@
         "provisional": true
       },
       {
-        "as_of": "2026-11-20",
+        "as_of": "2026-11-30",
+        "score": null,
+        "camp": "nicht eingeordnet",
+        "n": 0,
+        "provisional": true
+      },
+      {
+        "as_of": "2026-12-01",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
