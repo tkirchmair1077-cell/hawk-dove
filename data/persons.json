@@ -198,7 +198,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 13.4,
         "camp": "Centrist",
         "n": 3,
@@ -433,7 +433,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 44.4,
         "camp": "Hawk",
         "n": 4,
@@ -654,7 +654,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 65.3,
         "camp": "Hawk",
         "n": 3,
@@ -875,7 +875,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 7.7,
         "camp": "Centrist",
         "n": 2,
@@ -1110,7 +1110,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 40.0,
         "camp": "Hawk",
         "n": 1,
@@ -1324,7 +1324,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 15.0,
         "camp": "Centrist",
         "n": 1,
@@ -1341,11 +1341,11 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "full",
-    "evidence_count": 12,
+    "evidence_count": 13,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 60.7,
+    "score": 64.8,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "becoming more hawkish",
@@ -1435,6 +1435,13 @@
         "title": "The Economic Outlook and Some Thoughts on Labor Market Dynamism",
         "core_quote": "This means that even if, as I expect, the monthly rate of inflation improves in October, I am leaning toward supporting an increase in our policy rate of 25 basis points at the FOMC's December meeting. That's my plan if things proceed as I expect. But if the October CPI inflation data out later today are similar to the past two monthly readings—with core CPI inflation around 0.3 percent or even higher—then a stronger policy move may be needed. In that case, I believe a 50 basis point hike in the policy rate should be considered at the December meeting. Hiking only 25 basis points would put our credibility at risk, a risk I am not eager to take.",
         "primary_url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-11",
+        "title": "Discussion at the Atlantic Council Transatlantic Forum on GeoEconomics (event transcript)",
+        "core_quote": "So then I felt like twenty-five in December and twenty-five in January it's the same as fifty in December.",
+        "primary_url": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/",
         "quote_status": "verbatim official"
       }
     ],
@@ -1573,8 +1580,8 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-01",
-        "score": 60.7,
+        "as_of": "2026-12-14",
+        "score": 64.8,
         "camp": "Hawk",
         "n": 4,
         "provisional": false
@@ -1801,7 +1808,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 25.0,
         "camp": "Hawk",
         "n": 3,
@@ -2029,7 +2036,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 33.5,
         "camp": "Hawk",
         "n": 4,
@@ -2050,7 +2057,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 25.0,
+    "score": 31.7,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "becoming more hawkish",
@@ -2264,10 +2271,10 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-01",
-        "score": 25.0,
+        "as_of": "2026-12-14",
+        "score": 31.7,
         "camp": "Hawk",
-        "n": 4,
+        "n": 5,
         "provisional": false
       }
     ]
@@ -2492,7 +2499,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 18.9,
         "camp": "Centrist",
         "n": 4,
@@ -2685,7 +2692,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 35.0,
         "camp": "Hawk",
         "n": 2,
@@ -2913,7 +2920,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 20.2,
         "camp": "Hawk",
         "n": 2,
@@ -2934,10 +2941,10 @@
     "fallback_method": "fewer than 4 in-window scored official events (3)",
     "bar_note": "fewer than 4 in-window scored official events (3)",
     "camp": "Hawk",
-    "score": 45.0,
+    "score": 39.8,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
-    "trend_flag": "becoming more hawkish",
+    "trend_flag": "no material trend",
     "current_stance_label": "90-day / 30-day half-life, own scores",
     "public_camp_note": "Provisional: fewer than four in-window scored official events.",
     "weights_and_thresholds": "nicht validiert / not validated",
@@ -3099,10 +3106,10 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
-        "score": 45.0,
+        "as_of": "2026-12-14",
+        "score": 39.8,
         "camp": "Hawk",
-        "n": 2,
+        "n": 3,
         "provisional": true
       }
     ]
@@ -3119,8 +3126,8 @@
     "evidence_count": 4,
     "fallback_method": "in-window span 361 days is under 365",
     "bar_note": "in-window span 361 days is under 365",
-    "camp": "Centrist",
-    "score": 20.0,
+    "camp": "Hawk",
+    "score": 27.6,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "n/a",
     "trend_flag": "becoming more hawkish",
@@ -3292,10 +3299,10 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
-        "score": 20.0,
-        "camp": "Centrist",
-        "n": 1,
+        "as_of": "2026-12-14",
+        "score": 27.6,
+        "camp": "Hawk",
+        "n": 2,
         "provisional": true
       }
     ]
@@ -3667,7 +3674,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
@@ -3860,7 +3867,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": 24.8,
         "camp": "Hawk",
         "n": 2,
@@ -4032,7 +4039,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
@@ -4049,11 +4056,11 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "provisional",
-    "evidence_count": 14,
+    "evidence_count": 15,
     "fallback_method": "in-window span 133 days is under 365",
     "bar_note": "in-window span 133 days is under 365",
-    "camp": "Centrist",
-    "score": 18.2,
+    "camp": "Hawk",
+    "score": 20.8,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -4157,6 +4164,13 @@
         "title": "FOMC post-meeting press conference (opening statement and Q&A)",
         "core_quote": "This morning, the FOMC decided to maintain the target rate for the federal funds rate at 3¾ to 4 percent, in support of the Federal Reserve’s dual mandate. ... But inflation remains elevated. The Committee believes that the accumulation of more information will help it determine the policy stance appropriate to ensure a timely return of inflation to the 2 percent goal. ... And while overall financial conditions are tighter, I’m unwilling and unable to call them “tight.”",
         "primary_url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-09",
+        "title": "FOMC post-meeting press conference (opening statement)",
+        "core_quote": "This morning, by unanimous vote, the FOMC decided to raise the federal funds rate by ¼ percentage point to 4 to 4¼ percent, in support of the Federal Reserve’s dual mandate. ... I would be hard-pressed to characterize overall financial conditions as tight. ... We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. The trends going into today’s meeting showed that further action was needed.",
+        "primary_url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
         "quote_status": "verbatim official"
       }
     ],
@@ -4295,11 +4309,11 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
-        "score": 18.2,
-        "camp": "Centrist",
-        "n": 2,
-        "provisional": true
+        "as_of": "2026-12-14",
+        "score": 20.8,
+        "camp": "Hawk",
+        "n": 4,
+        "provisional": false
       }
     ]
   },
@@ -4459,7 +4473,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-14",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,

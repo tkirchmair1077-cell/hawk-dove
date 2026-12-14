@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-14",
   "timezone": "Europe/Zurich",
   "items": [
-    "Blackout since 28 Nov 2026 (before the December FOMC meeting). No new FOMC remarks are expected until the meeting; until then scores change only when older statements leave the 90-day window.",
-    "Values refreshed 1 Dec 2026 (catch-up since the 21 Nov build): new and newly found statements up to 27 Nov 2026 added; source weights changed to primary source 2/3, headline or press-only report 1/3. In the method box, «Offiziell» is the primary-source weight and «Interview mit zwei Quellen» / «Paraphrase» are the headline weight.",
+    "The FOMC blackout around the 8–9 Dec 2026 meeting (28 Nov 2026 to 10 Dec 2026) has ended. The next blackout starts on 16 Jan 2027, before the 26–27 Jan 2027 meeting (tentative). Between blackouts, scores change when new FOMC remarks are scored or when older statements leave the 90-day window.",
+    "Values refreshed 14 Dec 2026: new and newly found statements up to 11 Dec 2026 added; source weights changed to primary source 2/3, headline or press-only report 1/3. In the method box, «Offiziell» is the primary-source weight and «Interview mit zwei Quellen» / «Paraphrase» are the headline weight.",
     "Headline and press-only items show score, source type and date only; their wording is kept internal. The new items since 21 Nov are desk single-pass scores (d), not two-pass A/B.",
     "Quellengewichte: Primärquellen (Reden, Blogs, Testimony und Interviews, in denen das Mitglied selbst spricht) zählen 2/3, Headlines und Pressemeldungen 1/3; eine Headline zu einer bereits gewerteten Rede entfällt; alte unbestätigte Einträge bleiben bei 0. Diese Gewichte sowie die Dimensionsgewichte 40/20/20/10/10, das 90-Tage-Fenster mit 30 Tagen Halbwertszeit, die Lagerlinie ±20, die Halbwertszeit der 10-Jahres-Historie, die Shrinkage-Formel und der Standardwert ±25 für eine nicht bezifferte Bewegung sind nicht validiert.",
     "The attempted mapping from a speaker's stated path to the market path at the time of the statement does not hold. The public «vs. Markt» column is therefore a direction only (more hawkish than priced, less hawkish than priced, in line with pricing, or n/a). Basis-point figures taken from market pricing, futures or odds, and proxy series names are not in this package.",
