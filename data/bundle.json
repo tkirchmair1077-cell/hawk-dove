@@ -1,15 +1,15 @@
 {
   "as_of": {
-    "as_of_date": "2026-12-01",
+    "as_of_date": "2026-12-14",
     "as_of_timezone": "Europe/Zurich",
     "window_start": "2025-05-20",
-    "window_end": "2026-12-01",
+    "window_end": "2026-12-14",
     "model_version": "hawk-dove-score-v3.2f",
-    "ledger_version": "hawk-dove-ledger-v3.2f-r20261201",
+    "ledger_version": "hawk-dove-ledger-v3.2f-r20261214",
     "main_public_rating": "Variant B: current stance from own event scores, 90-day window, 30-day half-life, camp cuts at ±20 (score on −100..+100). The «vs. Markt» column is a direction only (more hawkish than priced / less hawkish than priced / in line with pricing / n/a). Figures taken from market pricing, proxy series names and the internal market-relative score are not published.",
     "vs_markt_rule": "Direction is taken from the sign of the unpublished market-relative current score, using the same ±20 cut as the camps. 'in line with pricing' means that score is between −20 and +20. 'n/a' means the 90-day stance could not be mapped to a market path or the member is not classified. The mapping itself is not validated and was judged not to hold; the column is diagnostic.",
     "official_quote_basis_points": "Official-transcript quotes may contain phrases such as '25 basis points' when that is the speaker's own wording. Those hits are not treated as leaks. Figures taken from market pricing, and proxy series names, are forbidden.",
-    "lean_history": "Monthly 90-day / 30-day-half-life current stance on own scores (Variant B), as-of each month-end from 2025-05-31 through the last month-end, plus the as-of date 2026-12-01. Each point records score, camp, n events in that 90-day window, and a provisional flag (n < 4 or no event). The 2026-12-01 point reproduces the published current score. No market-relative values are stored.",
+    "lean_history": "Monthly 90-day / 30-day-half-life current stance on own scores (Variant B), as-of each month-end from 2025-05-31 through the last month-end, plus the as-of date 2026-12-14. Each point records score, camp, n events in that 90-day window, and a provisional flag (n < 4 or no event). The 2026-12-14 point reproduces the published current score. No market-relative values are stored.",
     "weights": {
       "preferred_rate_path": 0.4,
       "timing_urgency": 0.2,
@@ -236,7 +236,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 13.4,
           "camp": "Centrist",
           "n": 3,
@@ -471,7 +471,7 @@
           "provisional": false
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 44.4,
           "camp": "Hawk",
           "n": 4,
@@ -692,7 +692,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 65.3,
           "camp": "Hawk",
           "n": 3,
@@ -913,7 +913,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 7.7,
           "camp": "Centrist",
           "n": 2,
@@ -1148,7 +1148,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 40.0,
           "camp": "Hawk",
           "n": 1,
@@ -1362,7 +1362,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 15.0,
           "camp": "Centrist",
           "n": 1,
@@ -1379,11 +1379,11 @@
       "alternate_current": "no",
       "interim": "no",
       "confidence": "full",
-      "evidence_count": 12,
+      "evidence_count": 13,
       "fallback_method": "in-window official record meets the 4-event / 365-day bar",
       "bar_note": "in-window official record meets the 4-event / 365-day bar",
       "camp": "Hawk",
-      "score": 60.7,
+      "score": 64.8,
       "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
       "vs_markt": "less hawkish than priced",
       "trend_flag": "becoming more hawkish",
@@ -1473,6 +1473,13 @@
           "title": "The Economic Outlook and Some Thoughts on Labor Market Dynamism",
           "core_quote": "This means that even if, as I expect, the monthly rate of inflation improves in October, I am leaning toward supporting an increase in our policy rate of 25 basis points at the FOMC's December meeting. That's my plan if things proceed as I expect. But if the October CPI inflation data out later today are similar to the past two monthly readings—with core CPI inflation around 0.3 percent or even higher—then a stronger policy move may be needed. In that case, I believe a 50 basis point hike in the policy rate should be considered at the December meeting. Hiking only 25 basis points would put our credibility at risk, a risk I am not eager to take.",
           "primary_url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+          "quote_status": "verbatim official"
+        },
+        {
+          "event_date": "2026-12-11",
+          "title": "Discussion at the Atlantic Council Transatlantic Forum on GeoEconomics (event transcript)",
+          "core_quote": "So then I felt like twenty-five in December and twenty-five in January it's the same as fifty in December.",
+          "primary_url": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/",
           "quote_status": "verbatim official"
         }
       ],
@@ -1611,8 +1618,8 @@
           "provisional": false
         },
         {
-          "as_of": "2026-12-01",
-          "score": 60.7,
+          "as_of": "2026-12-14",
+          "score": 64.8,
           "camp": "Hawk",
           "n": 4,
           "provisional": false
@@ -1839,7 +1846,7 @@
           "provisional": false
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 25.0,
           "camp": "Hawk",
           "n": 3,
@@ -2067,7 +2074,7 @@
           "provisional": false
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 33.5,
           "camp": "Hawk",
           "n": 4,
@@ -2088,7 +2095,7 @@
       "fallback_method": "in-window official record meets the 4-event / 365-day bar",
       "bar_note": "in-window official record meets the 4-event / 365-day bar",
       "camp": "Hawk",
-      "score": 25.0,
+      "score": 31.7,
       "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
       "vs_markt": "less hawkish than priced",
       "trend_flag": "becoming more hawkish",
@@ -2302,10 +2309,10 @@
           "provisional": false
         },
         {
-          "as_of": "2026-12-01",
-          "score": 25.0,
+          "as_of": "2026-12-14",
+          "score": 31.7,
           "camp": "Hawk",
-          "n": 4,
+          "n": 5,
           "provisional": false
         }
       ]
@@ -2530,7 +2537,7 @@
           "provisional": false
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 18.9,
           "camp": "Centrist",
           "n": 4,
@@ -2723,7 +2730,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 35.0,
           "camp": "Hawk",
           "n": 2,
@@ -2951,7 +2958,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 20.2,
           "camp": "Hawk",
           "n": 2,
@@ -2972,10 +2979,10 @@
       "fallback_method": "fewer than 4 in-window scored official events (3)",
       "bar_note": "fewer than 4 in-window scored official events (3)",
       "camp": "Hawk",
-      "score": 45.0,
+      "score": 39.8,
       "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
       "vs_markt": "less hawkish than priced",
-      "trend_flag": "becoming more hawkish",
+      "trend_flag": "no material trend",
       "current_stance_label": "90-day / 30-day half-life, own scores",
       "public_camp_note": "Provisional: fewer than four in-window scored official events.",
       "weights_and_thresholds": "nicht validiert / not validated",
@@ -3137,10 +3144,10 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
-          "score": 45.0,
+          "as_of": "2026-12-14",
+          "score": 39.8,
           "camp": "Hawk",
-          "n": 2,
+          "n": 3,
           "provisional": true
         }
       ]
@@ -3157,8 +3164,8 @@
       "evidence_count": 4,
       "fallback_method": "in-window span 361 days is under 365",
       "bar_note": "in-window span 361 days is under 365",
-      "camp": "Centrist",
-      "score": 20.0,
+      "camp": "Hawk",
+      "score": 27.6,
       "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
       "vs_markt": "n/a",
       "trend_flag": "becoming more hawkish",
@@ -3330,10 +3337,10 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
-          "score": 20.0,
-          "camp": "Centrist",
-          "n": 1,
+          "as_of": "2026-12-14",
+          "score": 27.6,
+          "camp": "Hawk",
+          "n": 2,
           "provisional": true
         }
       ]
@@ -3705,7 +3712,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": null,
           "camp": "nicht eingeordnet",
           "n": 0,
@@ -3898,7 +3905,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": 24.8,
           "camp": "Hawk",
           "n": 2,
@@ -4070,7 +4077,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": null,
           "camp": "nicht eingeordnet",
           "n": 0,
@@ -4087,11 +4094,11 @@
       "alternate_current": "no",
       "interim": "no",
       "confidence": "provisional",
-      "evidence_count": 14,
+      "evidence_count": 15,
       "fallback_method": "in-window span 133 days is under 365",
       "bar_note": "in-window span 133 days is under 365",
-      "camp": "Centrist",
-      "score": 18.2,
+      "camp": "Hawk",
+      "score": 20.8,
       "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
       "vs_markt": "less hawkish than priced",
       "trend_flag": "no material trend",
@@ -4195,6 +4202,13 @@
           "title": "FOMC post-meeting press conference (opening statement and Q&A)",
           "core_quote": "This morning, the FOMC decided to maintain the target rate for the federal funds rate at 3¾ to 4 percent, in support of the Federal Reserve’s dual mandate. ... But inflation remains elevated. The Committee believes that the accumulation of more information will help it determine the policy stance appropriate to ensure a timely return of inflation to the 2 percent goal. ... And while overall financial conditions are tighter, I’m unwilling and unable to call them “tight.”",
           "primary_url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf",
+          "quote_status": "verbatim official"
+        },
+        {
+          "event_date": "2026-12-09",
+          "title": "FOMC post-meeting press conference (opening statement)",
+          "core_quote": "This morning, by unanimous vote, the FOMC decided to raise the federal funds rate by ¼ percentage point to 4 to 4¼ percent, in support of the Federal Reserve’s dual mandate. ... I would be hard-pressed to characterize overall financial conditions as tight. ... We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. The trends going into today’s meeting showed that further action was needed.",
+          "primary_url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
           "quote_status": "verbatim official"
         }
       ],
@@ -4333,11 +4347,11 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
-          "score": 18.2,
-          "camp": "Centrist",
-          "n": 2,
-          "provisional": true
+          "as_of": "2026-12-14",
+          "score": 20.8,
+          "camp": "Hawk",
+          "n": 4,
+          "provisional": false
         }
       ]
     },
@@ -4497,7 +4511,7 @@
           "provisional": true
         },
         {
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-14",
           "score": null,
           "camp": "nicht eingeordnet",
           "n": 0,
@@ -4590,6 +4604,28 @@
       "final_preferred_rate_path": "not_observed",
       "final_timing_urgency": "not_observed",
       "final_balance_of_risks": 2,
+      "final_restrictiveness": "not_observed",
+      "final_reaction_function": "not_observed",
+      "in_window": true,
+      "weights_status": "nicht validiert / not validated"
+    },
+    {
+      "person_id": "barkin",
+      "person_name": "Thomas I. Barkin",
+      "event_date": "2026-12-11",
+      "title": "Press report of interview (wording internal)",
+      "primary_url": "",
+      "core_quote": null,
+      "quote_status": "headline / press report: wording internal; score, source type and date only",
+      "source_class": "interview/headline",
+      "source_type": "interview/headline",
+      "weight": 0.333,
+      "final_status": "agreed",
+      "final_score": 30.0,
+      "final_coverage_pct": 80.0,
+      "final_preferred_rate_path": 1,
+      "final_timing_urgency": 0,
+      "final_balance_of_risks": 1,
       "final_restrictiveness": "not_observed",
       "final_reaction_function": "not_observed",
       "in_window": true,
@@ -5388,6 +5424,28 @@
       "weights_status": "nicht validiert / not validated"
     },
     {
+      "person_id": "cook",
+      "person_name": "Lisa D. Cook",
+      "event_date": "2026-12-11",
+      "title": "News headline (wording internal)",
+      "primary_url": "",
+      "core_quote": null,
+      "quote_status": "headline / press report: wording internal; score, source type and date only",
+      "source_class": "interview/headline",
+      "source_type": "interview/headline",
+      "weight": 0.333,
+      "final_status": "agreed",
+      "final_score": 50.0,
+      "final_coverage_pct": 60.0,
+      "final_preferred_rate_path": 2,
+      "final_timing_urgency": "not_observed",
+      "final_balance_of_risks": 1,
+      "final_restrictiveness": "not_observed",
+      "final_reaction_function": "not_observed",
+      "in_window": true,
+      "weights_status": "nicht validiert / not validated"
+    },
+    {
       "person_id": "daly",
       "person_name": "Mary C. Daly",
       "event_date": "2025-08-06",
@@ -5579,6 +5637,28 @@
       "final_coverage_pct": 90.0,
       "final_preferred_rate_path": 1,
       "final_timing_urgency": 1,
+      "final_balance_of_risks": 1,
+      "final_restrictiveness": "not_observed",
+      "final_reaction_function": 1,
+      "in_window": true,
+      "weights_status": "nicht validiert / not validated"
+    },
+    {
+      "person_id": "goolsbee",
+      "person_name": "Austan D. Goolsbee",
+      "event_date": "2026-12-11",
+      "title": "News headline (wording internal)",
+      "primary_url": "",
+      "core_quote": null,
+      "quote_status": "headline / press report: wording internal; score, source type and date only",
+      "source_class": "interview/headline",
+      "source_type": "interview/headline",
+      "weight": 0.333,
+      "final_status": "agreed",
+      "final_score": 35.0,
+      "final_coverage_pct": 90.0,
+      "final_preferred_rate_path": 1,
+      "final_timing_urgency": 0,
       "final_balance_of_risks": 1,
       "final_restrictiveness": "not_observed",
       "final_reaction_function": 1,
@@ -7874,6 +7954,28 @@
       "weights_status": "nicht validiert / not validated"
     },
     {
+      "person_id": "waller",
+      "person_name": "Christopher J. Waller",
+      "event_date": "2026-12-11",
+      "title": "Discussion at the Atlantic Council Transatlantic Forum on GeoEconomics (event transcript)",
+      "primary_url": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/",
+      "core_quote": "So then I felt like twenty-five in December and twenty-five in January it's the same as fifty in December.",
+      "quote_status": "verbatim official",
+      "source_class": "official",
+      "source_type": "official",
+      "weight": 0.667,
+      "final_status": "agreed",
+      "final_score": 65.0,
+      "final_coverage_pct": 90.0,
+      "final_preferred_rate_path": 2,
+      "final_timing_urgency": 1,
+      "final_balance_of_risks": 1,
+      "final_restrictiveness": "not_observed",
+      "final_reaction_function": 1,
+      "in_window": true,
+      "weights_status": "nicht validiert / not validated"
+    },
+    {
       "person_id": "warsh",
       "person_name": "Kevin Warsh",
       "event_date": "2006-03-28",
@@ -8182,6 +8284,50 @@
       "weights_status": "nicht validiert / not validated"
     },
     {
+      "person_id": "warsh",
+      "person_name": "Kevin Warsh",
+      "event_date": "2026-12-09",
+      "title": "FOMC post-meeting press conference (opening statement)",
+      "primary_url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+      "core_quote": "This morning, by unanimous vote, the FOMC decided to raise the federal funds rate by ¼ percentage point to 4 to 4¼ percent, in support of the Federal Reserve’s dual mandate. ... I would be hard-pressed to characterize overall financial conditions as tight. ... We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. The trends going into today’s meeting showed that further action was needed.",
+      "quote_status": "verbatim official",
+      "source_class": "official",
+      "source_type": "official",
+      "weight": 0.667,
+      "final_status": "agreed",
+      "final_score": 30.0,
+      "final_coverage_pct": 80.0,
+      "final_preferred_rate_path": 1,
+      "final_timing_urgency": "not_observed",
+      "final_balance_of_risks": 1,
+      "final_restrictiveness": -1,
+      "final_reaction_function": 1,
+      "in_window": true,
+      "weights_status": "nicht validiert / not validated"
+    },
+    {
+      "person_id": "warsh",
+      "person_name": "Kevin Warsh",
+      "event_date": "2026-12-09",
+      "title": "News headline (wording internal)",
+      "primary_url": "",
+      "core_quote": null,
+      "quote_status": "headline / press report: wording internal; score, source type and date only",
+      "source_class": "interview/headline",
+      "source_type": "interview/headline",
+      "weight": 0.333,
+      "final_status": "agreed",
+      "final_score": 5.0,
+      "final_coverage_pct": 50.0,
+      "final_preferred_rate_path": "not_observed",
+      "final_timing_urgency": 0,
+      "final_balance_of_risks": 0,
+      "final_restrictiveness": "not_observed",
+      "final_reaction_function": 1,
+      "in_window": true,
+      "weights_status": "nicht validiert / not validated"
+    },
+    {
       "person_id": "williams",
       "person_name": "John C. Williams",
       "event_date": "2025-06-24",
@@ -8337,11 +8483,11 @@
     }
   ],
   "vorbehalte": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-14",
     "timezone": "Europe/Zurich",
     "items": [
-      "Blackout since 28 Nov 2026 (before the December FOMC meeting). No new FOMC remarks are expected until the meeting; until then scores change only when older statements leave the 90-day window.",
-      "Values refreshed 1 Dec 2026 (catch-up since the 21 Nov build): new and newly found statements up to 27 Nov 2026 added; source weights changed to primary source 2/3, headline or press-only report 1/3. In the method box, «Offiziell» is the primary-source weight and «Interview mit zwei Quellen» / «Paraphrase» are the headline weight.",
+      "The FOMC blackout around the 8–9 Dec 2026 meeting (28 Nov 2026 to 10 Dec 2026) has ended. The next blackout starts on 16 Jan 2027, before the 26–27 Jan 2027 meeting (tentative). Between blackouts, scores change when new FOMC remarks are scored or when older statements leave the 90-day window.",
+      "Values refreshed 14 Dec 2026: new and newly found statements up to 11 Dec 2026 added; source weights changed to primary source 2/3, headline or press-only report 1/3. In the method box, «Offiziell» is the primary-source weight and «Interview mit zwei Quellen» / «Paraphrase» are the headline weight.",
       "Headline and press-only items show score, source type and date only; their wording is kept internal. The new items since 21 Nov are desk single-pass scores (d), not two-pass A/B.",
       "Quellengewichte: Primärquellen (Reden, Blogs, Testimony und Interviews, in denen das Mitglied selbst spricht) zählen 2/3, Headlines und Pressemeldungen 1/3; eine Headline zu einer bereits gewerteten Rede entfällt; alte unbestätigte Einträge bleiben bei 0. Diese Gewichte sowie die Dimensionsgewichte 40/20/20/10/10, das 90-Tage-Fenster mit 30 Tagen Halbwertszeit, die Lagerlinie ±20, die Halbwertszeit der 10-Jahres-Historie, die Shrinkage-Formel und der Standardwert ±25 für eine nicht bezifferte Bewegung sind nicht validiert.",
       "The attempted mapping from a speaker's stated path to the market path at the time of the statement does not hold. The public «vs. Markt» column is therefore a direction only (more hawkish than priced, less hawkish than priced, in line with pricing, or n/a). Basis-point figures taken from market pricing, futures or odds, and proxy series names are not in this package.",
@@ -8579,12 +8725,12 @@
   ],
   "barometer": {
     "title": "FOMC · Hawk-Dove-Barometer (Variante B)",
-    "data_as_of": "27.11.2026 (Blackout seit 28.11.)",
+    "data_as_of": "11.12.2026 (Blackout 28.11.–10.12. beendet; nächster Blackout ab 16.01.)",
     "comment_as_of": "01.12.2026",
-    "delta": "Δ zum letzten Stand (20.11.): Stimmberechtigte +0.02, alle +0.02 (d)",
-    "value": 0.52,
-    "value_all": 0.6,
-    "value_label": "Stimmberechtigte · alle eingeordneten Mitglieder +0.60",
+    "delta": "Δ zum letzten Stand (20.11.): Stimmberechtigte +0.04, alle +0.04 (d)",
+    "value": 0.55,
+    "value_all": 0.62,
+    "value_label": "Stimmberechtigte · alle eingeordneten Mitglieder +0.62",
     "scale": [
       "−2 Senkung",
       "−1",
@@ -8665,11 +8811,11 @@
       {
         "name": "Waller",
         "voter": true,
-        "score": 1.21,
-        "page_score": "+60.7",
-        "source_type": "Interview (Primärquelle), Rede",
-        "date_display": "18.11.",
-        "sort_date": "2026-11-18"
+        "score": 1.3,
+        "page_score": "+64.8",
+        "source_type": "Rede, Interview (Primärquelle)",
+        "date_display": "11.12.",
+        "sort_date": "2026-12-11"
       },
       {
         "name": "Barr",
@@ -8692,11 +8838,11 @@
       {
         "name": "Cook",
         "voter": true,
-        "score": 0.5,
-        "page_score": "+25.0",
-        "source_type": "Rede",
-        "date_display": "20.11.",
-        "sort_date": "2026-11-20"
+        "score": 0.63,
+        "page_score": "+31.7",
+        "source_type": "Headline (U), Rede",
+        "date_display": "11.12.",
+        "sort_date": "2026-12-11"
       },
       {
         "name": "Paulson",
@@ -8728,20 +8874,20 @@
       {
         "name": "Goolsbee",
         "voter": false,
-        "score": 0.9,
-        "page_score": "+45.0",
+        "score": 0.8,
+        "page_score": "+39.8",
         "source_type": "Headline (U), Rede",
-        "date_display": "19.11.",
-        "sort_date": "2026-11-19"
+        "date_display": "11.12.",
+        "sort_date": "2026-12-11"
       },
       {
         "name": "Barkin",
         "voter": false,
-        "score": 0.4,
-        "page_score": "+20.0",
-        "source_type": "Rede",
-        "date_display": "22.9.",
-        "sort_date": "2026-09-22"
+        "score": 0.55,
+        "page_score": "+27.6",
+        "source_type": "Headline (U), Rede",
+        "date_display": "11.12.",
+        "sort_date": "2026-12-11"
       },
       {
         "name": "Powell",
@@ -8773,11 +8919,11 @@
       {
         "name": "Warsh",
         "voter": true,
-        "score": 0.36,
-        "page_score": "+18.2",
-        "source_type": "Pressekonferenz",
-        "date_display": "28.10.",
-        "sort_date": "2026-10-28"
+        "score": 0.42,
+        "page_score": "+20.8",
+        "source_type": "Pressekonferenz, Headline (U)",
+        "date_display": "9.12.",
+        "sort_date": "2026-12-09"
       },
       {
         "name": "Shukla",
