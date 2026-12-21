@@ -1,11 +1,11 @@
 {
   "title": "FOMC · Hawk-Dove-Barometer (Variante B)",
-  "data_as_of": "11.12.2026 (Blackout 28.11.–10.12. beendet; nächster Blackout ab 16.01.)",
+  "data_as_of": "18.12.2026 (Blackout 28.11.–10.12. beendet; nächster Blackout ab 16.01.)",
   "comment_as_of": "01.12.2026",
-  "delta": "Δ zum letzten Stand (20.11.): Stimmberechtigte +0.04, alle +0.04 (d)",
-  "value": 0.55,
-  "value_all": 0.62,
-  "value_label": "Stimmberechtigte · alle eingeordneten Mitglieder +0.62",
+  "delta": "Δ zum letzten Stand (20.11.): Stimmberechtigte +0.04, alle +0.02 (d)",
+  "value": 0.54,
+  "value_all": 0.61,
+  "value_label": "Stimmberechtigte · alle eingeordneten Mitglieder +0.61",
   "scale": [
     "−2 Senkung",
     "−1",
@@ -32,11 +32,11 @@
     {
       "name": "Williams",
       "voter": true,
-      "score": 0.27,
-      "page_score": "+13.4",
-      "source_type": "Headline (U), Rede",
-      "date_display": "23.11.",
-      "sort_date": "2026-11-23"
+      "score": 0.45,
+      "page_score": "+22.5",
+      "source_type": "Rede, Headline (U)",
+      "date_display": "18.12.",
+      "sort_date": "2026-12-18"
     },
     {
       "name": "Logan",
@@ -50,11 +50,11 @@
     {
       "name": "Musalem",
       "voter": false,
-      "score": 1.31,
-      "page_score": "+65.3",
+      "score": 1.3,
+      "page_score": "+65.2",
       "source_type": "Rede",
-      "date_display": "17.11.",
-      "sort_date": "2026-11-17"
+      "date_display": "14.12.",
+      "sort_date": "2026-12-14"
     },
     {
       "name": "Jefferson",
@@ -77,11 +77,11 @@
     {
       "name": "Bowman",
       "voter": true,
-      "score": 0.3,
-      "page_score": "+15.0",
+      "score": 0.23,
+      "page_score": "+11.5",
       "source_type": "Rede",
-      "date_display": "10.11.",
-      "sort_date": "2026-11-10"
+      "date_display": "16.12.",
+      "sort_date": "2026-12-16"
     },
     {
       "name": "Waller",
@@ -104,11 +104,11 @@
     {
       "name": "Hammack",
       "voter": true,
-      "score": 0.67,
-      "page_score": "+33.5",
+      "score": 0.68,
+      "page_score": "+34.0",
       "source_type": "Headline (U), Rede",
-      "date_display": "12.11.",
-      "sort_date": "2026-11-12"
+      "date_display": "17.12.",
+      "sort_date": "2026-12-17"
     },
     {
       "name": "Cook",
@@ -140,8 +140,8 @@
     {
       "name": "Schmid",
       "voter": false,
-      "score": 0.4,
-      "page_score": "+20.2",
+      "score": 0.3,
+      "page_score": "+15.0",
       "source_type": "Rede",
       "date_display": "15.11.",
       "sort_date": "2026-11-15"
@@ -149,11 +149,11 @@
     {
       "name": "Goolsbee",
       "voter": false,
-      "score": 0.8,
-      "page_score": "+39.8",
-      "source_type": "Headline (U), Rede",
-      "date_display": "11.12.",
-      "sort_date": "2026-12-11"
+      "score": 0.74,
+      "page_score": "+37.2",
+      "source_type": "Headline (U)",
+      "date_display": "17.12.",
+      "sort_date": "2026-12-17"
     },
     {
       "name": "Barkin",
@@ -176,11 +176,11 @@
     {
       "name": "Kashkari",
       "voter": true,
-      "score": 0.5,
-      "page_score": "+24.8",
-      "source_type": "Headline (U), Rede",
-      "date_display": "18.11.",
-      "sort_date": "2026-11-18"
+      "score": 0.36,
+      "page_score": "+18.1",
+      "source_type": "Rede, Headline (U)",
+      "date_display": "13.12.",
+      "sort_date": "2026-12-13"
     },
     {
       "name": "Venable",
@@ -194,8 +194,8 @@
     {
       "name": "Warsh",
       "voter": true,
-      "score": 0.42,
-      "page_score": "+20.8",
+      "score": 0.39,
+      "page_score": "+19.3",
       "source_type": "Pressekonferenz, Headline (U)",
       "date_display": "9.12.",
       "sort_date": "2026-12-09"
