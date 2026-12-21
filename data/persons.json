@@ -8,14 +8,14 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "full",
-    "evidence_count": 6,
+    "evidence_count": 8,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
-    "camp": "Centrist",
-    "score": 13.4,
+    "camp": "Hawk",
+    "score": 22.5,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "n/a",
-    "trend_flag": "no material trend",
+    "trend_flag": "becoming more hawkish",
     "current_stance_label": "90-day / 30-day half-life, own scores",
     "public_camp_note": "",
     "weights_and_thresholds": "nicht validiert / not validated",
@@ -60,6 +60,20 @@
         "title": "The Economic Mixdown (University of Mount Saint Vincent)",
         "core_quote": "We must take actions over time that will ensure that we get inflation back to our 2 percent goal in a timely manner and on a sustained basis. There is still work to do to get that done.",
         "primary_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-15",
+        "title": "Speech, 'Undiscovered Country' (NY Fed text)",
+        "core_quote": "My outlook is based on an assumption that some further tightening of the stance of policy will likely be appropriate next year",
+        "primary_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-18",
+        "title": "CNBC Squawk Box interview (CNBC text)",
+        "core_quote": "Given that we're seeing stronger demand, I think it does imply somewhat higher interest rates in order to make sure the demand and supply stay in balance.",
+        "primary_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
         "quote_status": "verbatim official"
       }
     ],
@@ -198,11 +212,11 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 13.4,
-        "camp": "Centrist",
-        "n": 3,
-        "provisional": true
+        "as_of": "2026-12-21",
+        "score": 22.5,
+        "camp": "Hawk",
+        "n": 6,
+        "provisional": false
       }
     ]
   },
@@ -433,7 +447,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 44.4,
         "camp": "Hawk",
         "n": 4,
@@ -450,11 +464,11 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "full",
-    "evidence_count": 8,
+    "evidence_count": 9,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 65.3,
+    "score": 65.2,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "becoming more hawkish",
@@ -516,6 +530,13 @@
         "title": "Remarks on the U.S. Economy and Monetary Policy",
         "core_quote": "I judge that further removal of monetary policy accommodation will be necessary soon. The economy will likely require several interest rate increases before the spring of 2027 to achieve price stability in a timely manner.",
         "primary_url": "https://www.stlouisfed.org/from-the-president/remarks/2026/remarks-on-us-economy-and-monetary-policy-argentina",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-14",
+        "title": "CNBC Squawk Box interview",
+        "core_quote": "So I see a few more rate increases.",
+        "primary_url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
         "quote_status": "verbatim official"
       }
     ],
@@ -654,11 +675,11 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 65.3,
+        "as_of": "2026-12-21",
+        "score": 65.2,
         "camp": "Hawk",
-        "n": 3,
-        "provisional": true
+        "n": 4,
+        "provisional": false
       }
     ]
   },
@@ -875,7 +896,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 7.7,
         "camp": "Centrist",
         "n": 2,
@@ -1110,7 +1131,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 40.0,
         "camp": "Hawk",
         "n": 1,
@@ -1127,11 +1148,11 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "full",
-    "evidence_count": 7,
+    "evidence_count": 8,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Centrist",
-    "score": 15.0,
+    "score": 11.5,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "n/a",
     "trend_flag": "becoming more hawkish",
@@ -1186,6 +1207,13 @@
         "title": "The U.S. Economy and Considerations for Monetary Policy",
         "core_quote": "Today, I am seeing signs that inflation pressures are persisting, while labor market conditions appear to be firming. This indicates that there is still work to do to bring inflation closer to 2 percent.",
         "primary_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-16",
+        "title": "Speech, Yale CEO Summit (Fed Board text)",
+        "core_quote": "Inflation has remained elevated and more persistent than I expected, though I expect core PCE to moderate; financial conditions have tightened significantly and I am not on a preset course",
+        "primary_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
         "quote_status": "verbatim official"
       }
     ],
@@ -1324,10 +1352,10 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 15.0,
+        "as_of": "2026-12-21",
+        "score": 11.5,
         "camp": "Centrist",
-        "n": 1,
+        "n": 2,
         "provisional": true
       }
     ]
@@ -1580,7 +1608,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 64.8,
         "camp": "Hawk",
         "n": 4,
@@ -1808,7 +1836,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 25.0,
         "camp": "Hawk",
         "n": 3,
@@ -1829,7 +1857,7 @@
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
     "camp": "Hawk",
-    "score": 33.5,
+    "score": 34.0,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -2036,10 +2064,10 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-14",
-        "score": 33.5,
+        "as_of": "2026-12-21",
+        "score": 34.0,
         "camp": "Hawk",
-        "n": 4,
+        "n": 5,
         "provisional": false
       }
     ]
@@ -2271,7 +2299,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 31.7,
         "camp": "Hawk",
         "n": 5,
@@ -2499,7 +2527,7 @@
         "provisional": false
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 18.9,
         "camp": "Centrist",
         "n": 4,
@@ -2692,7 +2720,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 35.0,
         "camp": "Hawk",
         "n": 2,
@@ -2712,13 +2740,13 @@
     "evidence_count": 9,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
-    "camp": "Hawk",
-    "score": 20.2,
+    "camp": "Centrist",
+    "score": 15.0,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
-    "vs_markt": "less hawkish than priced",
+    "vs_markt": "n/a",
     "trend_flag": "no material trend",
     "current_stance_label": "90-day / 30-day half-life, own scores",
-    "public_camp_note": "Current own-score stance is just above the +20 Hawk cut-off.",
+    "public_camp_note": "",
     "weights_and_thresholds": "nicht validiert / not validated",
     "official_quotes": [
       {
@@ -2920,10 +2948,10 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 20.2,
-        "camp": "Hawk",
-        "n": 2,
+        "as_of": "2026-12-21",
+        "score": 15.0,
+        "camp": "Centrist",
+        "n": 1,
         "provisional": true
       }
     ]
@@ -2941,7 +2969,7 @@
     "fallback_method": "fewer than 4 in-window scored official events (3)",
     "bar_note": "fewer than 4 in-window scored official events (3)",
     "camp": "Hawk",
-    "score": 39.8,
+    "score": 37.2,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -3106,8 +3134,8 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 39.8,
+        "as_of": "2026-12-21",
+        "score": 37.2,
         "camp": "Hawk",
         "n": 3,
         "provisional": true
@@ -3299,7 +3327,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": 27.6,
         "camp": "Hawk",
         "n": 2,
@@ -3674,7 +3702,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
@@ -3691,11 +3719,11 @@
     "alternate_current": "no",
     "interim": "no",
     "confidence": "full",
-    "evidence_count": 4,
+    "evidence_count": 5,
     "fallback_method": "in-window official record meets the 4-event / 365-day bar",
     "bar_note": "in-window official record meets the 4-event / 365-day bar",
-    "camp": "Hawk",
-    "score": 24.8,
+    "camp": "Centrist",
+    "score": 18.1,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -3729,6 +3757,13 @@
         "title": "C. Peter McColough Series on International Economics Q&A, Council on Foreign Relations",
         "core_quote": "My basic takeaway on the inflation data is that inflation is still too high. It’s running, you know, there are many different measures of inflation, but it’s running at around a 3 percent rate. It’s been elevated now for more than five years. […] I jotted down two hikes this year. And these are jotting down in pencil. This is as of September. I had jotted down two hikes for this year, one in September and then one later on this year. […] That would suggest one more left this year. And then another one in 2027. […] the longer the economy is proving to be resilient in the face of all these shocks, the more I am questioning how tight is monetary policy.",
         "primary_url": "https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-neel-kashkari",
+        "quote_status": "verbatim official"
+      },
+      {
+        "event_date": "2026-12-13",
+        "title": "CBS Face the Nation interview (CBS transcript)",
+        "core_quote": "Overall, the bottom line is inflation is still way too high.",
+        "primary_url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/",
         "quote_status": "verbatim official"
       }
     ],
@@ -3867,10 +3902,10 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 24.8,
-        "camp": "Hawk",
-        "n": 2,
+        "as_of": "2026-12-21",
+        "score": 18.1,
+        "camp": "Centrist",
+        "n": 3,
         "provisional": true
       }
     ]
@@ -4039,7 +4074,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
@@ -4059,8 +4094,8 @@
     "evidence_count": 15,
     "fallback_method": "in-window span 133 days is under 365",
     "bar_note": "in-window span 133 days is under 365",
-    "camp": "Hawk",
-    "score": 20.8,
+    "camp": "Centrist",
+    "score": 19.3,
     "camp_basis": "own scores, 90-day window, 30-day half-life, ±20 (Variant B; main view)",
     "vs_markt": "less hawkish than priced",
     "trend_flag": "no material trend",
@@ -4309,11 +4344,11 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
-        "score": 20.8,
-        "camp": "Hawk",
-        "n": 4,
-        "provisional": false
+        "as_of": "2026-12-21",
+        "score": 19.3,
+        "camp": "Centrist",
+        "n": 3,
+        "provisional": true
       }
     ]
   },
@@ -4473,7 +4508,7 @@
         "provisional": true
       },
       {
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-21",
         "score": null,
         "camp": "nicht eingeordnet",
         "n": 0,
